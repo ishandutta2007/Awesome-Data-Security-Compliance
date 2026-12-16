@@ -1,46 +1,43 @@
-# Awesome-Data-Security-Compliance
+<div align="center">
+  <img src="./assets/banner.svg" alt="Awesome Data Security and Compliance Banner" width="100%" />
+</div>
 
-## Top Data Security & Compliance Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Data-Security-Compliance/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Data-Security-Compliance?style=flat-square&color=gold" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🛡️ Awesome Data Security & Compliance
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Cloud & Data Security Posture Management (DSPM/CSPM), Continuous Compliance Automation (SOC 2 / ISO 27001 / GDPR / DPDP / HIPAA), Fine-Grained Data Access Control, PII Discovery & Zero-Trust Data Proxies*  
+> **Curated List of Top SaaS Platforms & Open-Source GitHub Projects for Data Security Posture Management (DSPM), Cloud Security (CSPM), Continuous Compliance Automation (SOC 2, ISO 27001, GDPR, DPDP, HIPAA, PCI-DSS), Fine-Grained Data Access Control, PII Discovery & Zero-Trust Data Proxies.**
 
 **Last updated: December 2026**
 
-
-
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Data Security & Compliance**. These tools continuously audit cloud and data warehouse configurations against regulatory frameworks (SOC 2, ISO 27001, HIPAA, PCI-DSS, GDPR, India's DPDP Act), discover and classify sensitive PII/PHI datasets, enforce attribute-based data masking and row-level access controls, and monitor database and AI prompt activity for exfiltration or policy violations.
-
-
-
-**Examples** include Databricks Security and Compliance Center, Vanta, Drata, Immuta, Privacera, Wiz, BigID, OneTrust, Cyral, and Nightfall AI (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for Cloud & Data Security Posture Management (`Prowler`, `Cloud Custodian`, `Steampipe / Powerpipe`, `OpenSCAP`), open-source GRC & continuous compliance platforms (`CISO Assistant`, `Eramba`), fine-grained data authorization & lakehouse governance (`Apache Ranger`, `Open Policy Agent (OPA)`, `Unity Catalog OSS`, `OpenFGA`), and PII discovery, DLP & zero-trust database proxies (`Microsoft Presidio`, `LLM Guard`, `Teleport`, `OpenBao`) — ideal for security architects, compliance engineers, DPOs, and data platform teams building sovereign security and compliance stacks.
-
-
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **Data Security & Compliance** market (spanning DSPM, enterprise data governance, and continuous compliance automation) is estimated at **$25B–$35B+ in 2026** and growing rapidly at >18% CAGR, driven by AI data governance, multi-cloud sprawl, and strict privacy regulations. The sector is **moderately fragmented** across specialized niches (e.g., GRC automation, PII discovery, ABAC data proxies), though it is steadily **consolidating** around major cloud and CNAPP platforms (such as Google's acquisition of Wiz and Varonis's acquisition of Cyral).
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,130 +52,94 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Nightfall AI](https://nightfall.ai)** | Cloud-native Data Loss Prevention (DLP) platform using machine learning detectors to discover, classify, and redact PII, API secrets, and PCI data across SaaS apps and LLM prompts. | ~$195/user/yr (Foundation) / ~$275/user/yr (Premier) | Free Developer API tier (3 GB/mo); 7-day enterprise trial (150 GB data-at-rest) | ~$25M–$35M ARR ($60.3M raised) |
 | **[Cyral (Acquired by Varonis)](https://cyral.com)** | Cloud-native database activity monitoring (DAM) and stateless data proxy enforcing SSO authentication, dynamic row/column masking, and real-time query governance. | ~$50/identity/mo | Free trial available (identity- & scope-limited PoC) | ~$25M est. acquisition (Varonis parent) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*(Sorted by GitHub star count descending)*
 
+- **[Trivy](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
+  Comprehensive open-source security scanner for container images, Kubernetes manifests, IaC templates, and repositories for vulnerabilities, misconfigurations, and leaked secrets.
 
+- **[Gitleaks](https://github.com/gitleaks/gitleaks)** [![GitHub stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
+  Fast, lightweight SAST tool for detecting hardcoded secrets like database passwords, API keys, and tokens in Git repositories.
 
-- **[Prowler](https://github.com)**  
+- **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** [![GitHub stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
+  High-precision secret scanner that finds, classifies, and verifies leaked credentials across Git repos, S3 buckets, Docker images, and CI/CD pipelines.
 
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+  Zero-trust identity-aware access proxy providing passwordless, audited access to databases, Kubernetes clusters, SSH servers, and internal web apps.
+
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  Unified open-source XDR and SIEM platform offering continuous compliance monitoring (PCI-DSS, GDPR, HIPAA, NIST), file integrity monitoring, and threat detection.
+
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  Unified metadata platform for data discovery, PII classification, data contracts, lineage, and ownership governance across modern data stacks.
+
+- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Leading open-source Cloud Security Posture Management (CSPM) tool auditing AWS, Azure, GCP, and Kubernetes against CIS, NIST, ISO 27001, PCI-DSS, HIPAA, SOC 2, and GDPR benchmarks.
 
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+  Extensible metadata platform for propagating PII sensitivity tags, governance policies, and end-to-end data lineage across enterprise data estates.
 
-
-- **[CISO Assistant (Intuitem)](https://github.com)**  
-
-  Modern open-source Governance, Risk, and Compliance (GRC) platform (open-source Vanta/Drata compliance hub) managing ISO 27001, SOC 2, NIST CSF, GDPR, and DPDP audits.
-
-
-
-- **[Cloud Custodian](https://github.com)**  
-
-  CNCF-incubating rules engine for cloud security and governance using declarative YAML policies to detect and auto-remediate unencrypted databases, public buckets, and compliance drift.
-
-
-
-- **[Steampipe & Powerpipe (Turbot)](https://github.com)**  
-
-  Open-source compliance-as-code dashboards and SQL query engine auditing AWS, Azure, GCP, Kubernetes, Snowflake, and GitHub against 50+ regulatory compliance benchmarks.
-
-
-
-- **[Apache Ranger](https://github.com)**  
-
-  Industry-standard open-source data security framework providing tag-based access control, row-level filtering, dynamic column masking, and centralized audit logs across lakehouses.
-
-
-
-- **[Open Policy Agent (OPA)](https://github.com)**  
-
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF-graduated general-purpose policy engine enabling declarative, policy-as-code authorization (`Rego`) across data APIs, Trino, Kubernetes, and microservices.
 
-
-
-- **[Microsoft Presidio](https://github.com)**  
-
+- **[Microsoft Presidio](https://github.com/microsoft/presidio)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white)](https://github.com/microsoft/presidio/stargazers)  
   Context-aware open-source PII detection and anonymization SDK identifying, redacting, hashing, or masking sensitive entities across structured tables, free text, and images.
 
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+  CNCF-graduated cloud-native runtime security tool detecting anomalous activity, unauthorized data access, and container/host threats in real time.
 
+- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+  Open-source secrets management, encryption-as-a-service, and dynamic database credential rotation platform (community-driven fork of Vault).
 
-- **[Unity Catalog (Open Source)](https://github.com)**  
+- **[Steampipe](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+  Open-source SQL query engine and compliance-as-code platform auditing AWS, Azure, GCP, Kubernetes, Snowflake, and GitHub against 50+ regulatory benchmarks.
 
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+  High-performance, flexible authorization/permission engine inspired by Google Zanzibar for fine-grained Relationship-Based Access Control (ReBAC).
+
+- **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
+  CNCF-incubating rules engine for cloud security and governance using declarative YAML policies to detect and auto-remediate unencrypted databases, public buckets, and compliance drift.
+
+- **[CISO Assistant (Intuitem)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+  Modern open-source Governance, Risk, and Compliance (GRC) platform (open-source Vanta/Drata alternative) managing ISO 27001, SOC 2, NIST CSF, GDPR, and DPDP audits.
+
+- **[Cerbos](https://github.com/cerbos/cerbos)** [![GitHub stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
+  Stateless, scalable open-source authorization layer for implementing Attribute-Based Access Control (ABAC) and Role-Based Access Control (RBAC) across data services.
+
+- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
   Open, multi-modal catalog for data and AI governing tabular datasets (Delta Lake, Apache Iceberg), unstructured volumes, and AI functions with unified access APIs.
 
+- **[LLM Guard](https://github.com/protectai/llm-guard)** [![GitHub stars](https://img.shields.io/github/stars/protectai/llm-guard?style=social&color=white)](https://github.com/protectai/llm-guard/stargazers)  
+  Open-source security toolkit for LLM interactions, providing PII anonymization, prompt injection detection, and data leakage prevention.
 
+- **[OpenSCAP](https://github.com/OpenSCAP/openscap)** [![GitHub stars](https://img.shields.io/github/stars/OpenSCAP/openscap?style=social&color=white)](https://github.com/OpenSCAP/openscap/stargazers)  
+  Automated OS-level security baseline and compliance verification tool (CIS, STIG, PCI-DSS) for self-hosted database and infrastructure nodes.
 
-- **[Teleport](https://github.com)**  
+- **[pgAudit](https://github.com/pgaudit/pgaudit)** [![GitHub stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social&color=white)](https://github.com/pgaudit/pgaudit/stargazers)  
+  PostgreSQL extension providing detailed session and object-level audit logging required by HIPAA, SOC 2, and financial regulations.
 
-  Open-source identity-aware access proxy providing Zero Trust, short-lived certificate access, MFA, and full SQL query/session recording for PostgreSQL, MySQL, MongoDB, and Kubernetes.
+- **[Apache Ranger](https://github.com/apache/ranger)** [![GitHub stars](https://img.shields.io/github/stars/apache/ranger?style=social&color=white)](https://github.com/apache/ranger/stargazers)  
+  Industry-standard open-source data security framework providing tag-based access control, row-level filtering, dynamic column masking, and centralized audit logs across lakehouses.
 
+---
 
+## 📈 Star History
 
-- **[OpenBao](https://github.com)** & **[HashiCorp Vault](https://github.com)**  
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Data-Security-Compliance&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Data-Security-Compliance&type=date&legend=top-left)
 
-  Open-source secrets management, encryption-as-a-service, and dynamic short-lived database credential engines with hardware KMS auto-unseal and audit logging.
+---
 
+## 💖 Support
 
+Thank you for exploring **Awesome Data Security & Compliance**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your security, compliance, and data engineering teams
 
-- **[Fides (Ethyca)](https://github.com)**  
-
-  Open-source privacy engineering platform enabling developers to declare privacy taxonomies as code and automate GDPR/CCPA/DPDP Right-to-Erasure, consent, and DSAR workflows.
-
-
-
-- **[LLM Guard (Protect AI)](https://github.com)**  
-
-  Open-source security toolkit for LLM pipelines featuring real-time PII/secret DLP detection, vault-backed deanonymization, and prompt-injection protection.
-
-
-
-- **[Eramba (Community Edition)](https://github.com)**  
-
-  Comprehensive open-source GRC platform managing compliance mappings, risk registers, security policies, third-party vendor audits, and internal controls.
-
-
-
-- **[Wazuh](https://github.com)**  
-
-  Unified open-source XDR and SIEM platform offering File Integrity Monitoring (FIM), configuration assessment (SCA), vulnerability detection, and PCI-DSS/HIPAA/GDPR log auditing.
-
-
-
-- **[Piicatcher (Tokern)](https://github.com)**  
-
-  Open-source sensitive data discovery scanner inspecting relational databases and cloud warehouses to catalog PII/PHI columns automatically.
-
-
-
-- **[PostgreSQL Anonymizer (`postgresql_anonymizer`)](https://gitlab.com)** & **[Greenmask](https://github.com)**  
-
-  Open-source PostgreSQL masking and anonymization tools enforcing dynamic column masking and referentially intact anonymized staging exports.
-
-
-
-- **[OpenFGA](https://github.com)** & **[Cerbos](https://github.com)**  
-
-  Cloud-native open-source authorization engines for fine-grained Relationship-Based (ReBAC) and Attribute-Based (ABAC) access control over sensitive datasets.
-
-
-
-- **[Gitleaks](https://github.com)** & **[TruffleHog](https://github.com)**  
-
-  High-speed open-source secret scanners detecting leaked database passwords, cloud keys, and API tokens across Git repositories, S3 buckets, and CI pipelines.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[pgAudit](https://github.com)** for detailed PostgreSQL session and object-level audit logging required by HIPAA, SOC 2, and financial regulations.
-
-- **[Trivy](https://github.com)** for scanning container images, Kubernetes manifests, and Infrastructure-as-Code templates for security misconfigurations and secrets.
-
-- **[OpenSCAP](https://github.com)** for automated OS-level security baseline and compliance verification (CIS, STIG, PCI-DSS) on self-hosted database nodes.
-
-- **[DataHub](https://github.com)** and **[OpenMetadata](https://github.com)** for propagating PII sensitivity classifications, data contracts, and ownership governance across data estates.
-
-- Many community **OpenTofu / Terraform Security Guardrail Modules** enforcing encryption-at-rest, TLS-only connections, and private VPC endpoints across cloud data services.
+<a href="https://github.com/sponsors/ishandutta2007">
+  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Sponsor%20on%20GitHub-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor on GitHub" />
+</a>
