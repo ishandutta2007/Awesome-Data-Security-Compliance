@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Security and Compliance Center](https://databricks.com)**  
-
-  Unified cloud security and compliance posture dashboard inside Databricks monitoring Unity Catalog governance, HIPAA/PCI-DSS/GDPR controls, customer-managed keys, and audit logs.
-
-
-
-- **[Vanta](https://vanta.com)**  
-
-  Automated trust management and continuous compliance platform streamlining SOC 2, ISO 27001, HIPAA, GDPR, and PCI-DSS evidence collection across cloud and data infrastructure.
-
-
-
-- **[Drata](https://drata.com)**  
-
-  Continuous security and compliance automation platform monitoring cloud databases, identity providers, and code repositories with automated audit readiness and risk management.
-
-
-
-- **[Wiz](https://wiz.io)**  
-
-  Cloud-Native Application Protection Platform (CNAPP) and Data Security Posture Management (DSPM) solution mapping toxic combinations of exposed data stores, identities, and vulnerabilities.
-
-
-
-- **[Immuta](https://immuta.com)**  
-
-  Cloud data security platform automating attribute-based access control (ABAC), dynamic data masking, and real-time query auditing across Snowflake, Databricks, BigQuery, and Redshift.
-
-
-
-- **[Privacera](https://privacera.com)**  
-
-  Enterprise data governance and security platform (built on Apache Ranger) providing unified fine-grained access control, encryption, and dynamic PII masking across hybrid clouds.
-
-
-
-- **[BigID](https://bigid.com)**  
-
-  AI-augmented data intelligence platform specializing in automated PII/PHI sensitive data discovery, classification, DSPM risk scoring, and privacy regulation compliance.
-
-
-
-- **[OneTrust](https://onetrust.com)**  
-
-  Enterprise Trust Intelligence platform uniting privacy compliance automation, consent management, DSAR fulfillment, AI governance, and third-party risk management.
-
-
-
-- **[Cyral (Acquired by Varonis)](https://cyral.com)**  
-
-  Cloud-native database activity monitoring (DAM) and stateless data proxy enforcing SSO authentication, dynamic row/column masking, and real-time query governance.
-
-
-
-- **[Nightfall AI](https://nightfall.ai)**  
-
-  Cloud-native Data Loss Prevention (DLP) platform using machine learning detectors to discover, classify, and redact PII, API secrets, and PCI data across SaaS apps and LLM prompts.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Databricks Security and Compliance Center](https://databricks.com)** | Unified cloud security and compliance posture dashboard inside Databricks monitoring Unity Catalog governance, HIPAA/PCI-DSS/GDPR controls, customer-managed keys, and audit logs. | $0.10–$0.15/DBU (Jobs Light) / $0.22/DBU (SQL Classic) | Free Edition (forever, non-commercial, 2X-Small SQL warehouse, max 5 concurrent tasks); 14–28 day trial ($400 DBU credits, excludes cloud infra) | $62B+ valuation |
+| **[Wiz](https://wiz.io)** | Cloud-Native Application Protection Platform (CNAPP) and Data Security Posture Management (DSPM) solution mapping toxic combinations of exposed data stores, identities, and vulnerabilities. | ~$12,000–$25,000+/yr (workload-based enterprise) | 14–30 day PoC trial (scoped cloud accounts, agentless scan) | $32B acquisition (Google) / $1B+ ARR |
+| **[OneTrust](https://onetrust.com)** | Enterprise Trust Intelligence platform uniting privacy compliance automation, consent management, DSAR fulfillment, AI governance, and third-party risk management. | ~$10,000/yr (~$800+/mo per module) | No self-serve free trial (custom sales PoC only; free standalone cookie/CCPA tools) | $4.5B valuation / $500M+ ARR |
+| **[Vanta](https://vanta.com)** | Automated trust management and continuous compliance platform streamlining SOC 2, ISO 27001, HIPAA, GDPR, and PCI-DSS evidence collection across cloud and data infrastructure. | ~$7,500–$14,000/yr (Essentials, 1–20 employees, 1 framework) | No self-serve free trial (sales-guided demo/trial only) | $4.15B valuation / ~$300M ARR |
+| **[Drata](https://drata.com)** | Continuous security and compliance automation platform monitoring cloud databases, identity providers, and code repositories with automated audit readiness and risk management. | ~$7,500–$15,000/yr (Foundation, up to 50 employees, 1 framework) | No self-serve free trial (sales-guided demo only) | $2B valuation / $100M+ ARR |
+| **[BigID](https://bigid.com)** | AI-augmented data intelligence platform specializing in automated PII/PHI sensitive data discovery, classification, DSPM risk scoring, and privacy regulation compliance. | ~$25,000/yr (Express) | No self-serve free trial (sales-guided PoC / risk assessment only) | $1B+ valuation / ~$100M–$108M ARR |
+| **[Immuta](https://immuta.com)** | Cloud data security platform automating attribute-based access control (ABAC), dynamic data masking, and real-time query auditing across Snowflake, Databricks, BigQuery, and Redshift. | ~£800/user/yr (BI) to ~£8,000/user/yr (Policy Owner) | 7–30 day guided PoC sandbox (limited data sources & policy rules) | ~$266M raised (near-unicorn) |
+| **[Privacera](https://privacera.com)** | Enterprise data governance and security platform (built on Apache Ranger) providing unified fine-grained access control, encryption, and dynamic PII masking across hybrid clouds. | ~$50,000+/yr (enterprise contract) | No self-serve free trial (custom sales PoC only) | ~$22M–$38.5M/yr revenue ($68M raised) |
+| **[Nightfall AI](https://nightfall.ai)** | Cloud-native Data Loss Prevention (DLP) platform using machine learning detectors to discover, classify, and redact PII, API secrets, and PCI data across SaaS apps and LLM prompts. | ~$195/user/yr (Foundation) / ~$275/user/yr (Premier) | Free Developer API tier (3 GB/mo); 7-day enterprise trial (150 GB data-at-rest) | ~$25M–$35M ARR ($60.3M raised) |
+| **[Cyral (Acquired by Varonis)](https://cyral.com)** | Cloud-native database activity monitoring (DAM) and stateless data proxy enforcing SSO authentication, dynamic row/column masking, and real-time query governance. | ~$50/identity/mo | Free trial available (identity- & scope-limited PoC) | ~$25M est. acquisition (Varonis parent) |
 
 
 
